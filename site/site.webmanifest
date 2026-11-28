@@ -1,0 +1,16 @@
+{
+ "name": "Scan Hydro Fuite",
+ "short_name": "Scan Hydro",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#06161f",
+ "theme_color": "#06161f",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
